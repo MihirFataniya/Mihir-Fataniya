@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  📍 India
+  📍 Gandhinagar, India
 </p>
 
 ## 👨‍💻 About Me
